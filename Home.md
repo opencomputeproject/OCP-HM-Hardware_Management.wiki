@@ -1,8 +1,3 @@
-<figure>
-<img src="OCP-hardware-management-v1-17a3x.png" title="OCP-hardware-management-v1-17a3x.png" />
-<figcaption>OCP-hardware-management-v1-17a3x.png</figcaption>
-</figure>
-
 # Welcome to the OCP Hardware Management Project WIKI!
 
 This Project is open to the public and we welcome all those who would like to be involved.
