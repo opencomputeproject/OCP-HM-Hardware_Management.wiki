@@ -29,7 +29,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 The documents and collateral associated with this Project
 
-* [Specs & Designs](https://www.opencompute.org/wiki/Hardware_Management/SpecsAndDesigns)
+* [Specs & Designs](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Specs-and-Designs)
 * [OCP Profiles Github](https://github.com/opencomputeproject/OCP-Profiles)
 
 ### Processes
