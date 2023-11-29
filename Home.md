@@ -1,8 +1,8 @@
 # Welcome to the OCP Hardware Management Project WIKI!
 
-This Project is open to the public and we welcome all those who would like to be involved.
+*Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](http://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.*
 
-Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](http://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.
+This Project is open to the public and we welcome all those who would like to be involved.
 
 ## Project Leadership
 
