@@ -21,7 +21,7 @@ This Project is open to the public and we welcome all those who would like to be
 * [Interoperability Profile Workstream Wiki](https://www.opencompute.org/w/index.php?title=Manageability_Profile_Workstream) - [John Leung](mailto:john.leung@ocproject.net) (Intel)
 * [Manageability Profile Workstream](https://github.com/opencomputeproject/OCP-HM-MP-Manageability_Profile/wiki)
 * [OpenRMC-DM Subproject](https://www.opencompute.org/wiki/Hardware_Management/Open_RMC) - [Han Wang](mailto:han.wang@ocproject.net) (Meta), [Maciej Mis](mailto:maciej.mis@intel.com) (Intel)
-* [RAS API Workstream Wiki](https://www.opencompute.org/w/index.php?title=RAS_API_Workstream) - [Antonio Hasbun](mailto:antonio.j.hasbun.marin@intel.com) (Intel) &amp; [Drew Walton](mailto:acwalton@google.com) (Google)
+* [RAS API Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-RAS_API/wiki) - [Antonio Hasbun](mailto:antonio.j.hasbun.marin@intel.com) (Intel) &amp; [Drew Walton](mailto:acwalton@google.com) (Google)
 
 ### Incubation Committee Representative
 
