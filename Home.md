@@ -19,6 +19,7 @@ This Project is open to the public and we welcome all those who would like to be
 * [Hardware Fault Mgmt Subproject](https://www.opencompute.org/projects/hardware-fault-management-incubation) - [Rama Bhimanadhuni](mailto:rama.bhimanadhuni@ocproject.net) (Microsoft), &amp; [Yogesh Yarma](mailto:yogesh.yarma@ocproject.net) (Intel)
 * [Hardware Mgmt Module Subproject](https://www.opencompute.org/projects/hardware-management-module-incubation) - [Qian Wang](mailto:qian.wang@ocproject.net) (Intel), [Eric Schobe](mailto:eric.shobe@ocproject.net) (Dropbox).
 * [Interoperability Profile Workstream Wiki](https://www.opencompute.org/w/index.php?title=Manageability_Profile_Workstream) - [John Leung](mailto:john.leung@ocproject.net) (Intel)
+* [Manageability Profile Workstream](https://github.com/opencomputeproject/OCP-HM-MP-Manageability_Profile/wiki)
 * [OpenRMC-DM Subproject](https://www.opencompute.org/wiki/Hardware_Management/Open_RMC) - [Han Wang](mailto:han.wang@ocproject.net) (Meta), [Maciej Mis](mailto:maciej.mis@intel.com) (Intel)
 * [RAS API Workstream Wiki](https://www.opencompute.org/w/index.php?title=RAS_API_Workstream) - [Antonio Hasbun](mailto:antonio.j.hasbun.marin@intel.com) (Intel) &amp; [Drew Walton](mailto:acwalton@google.com) (Google)
 
