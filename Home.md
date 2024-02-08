@@ -73,6 +73,7 @@ The Hardware Mgmt Project meeting is held on the third Tuesday of every month at
 * [January 16, 2024](https://www.youtube.com/watch?v=3VoryqOLPEI)
 * [November 21, 2023](https://www.youtube.com/watch?v=fhLwJz-Cz-w)
 * [October 10, 2023](https://www.youtube.com/watch?v=4D86XVyNaEE)
+* [September 19, 2023](https://www.youtube.com/watch?v=Jt6k7XqGGOM)
 * [August 15, 2023](https://www.youtube.com/watch?v=hFaAErEsLns)
 * [August 1, 2023](https://www.youtube.com/watch?v=uFavVVW2nEI)
 * [July 18, 2023](https://www.youtube.com/watch?v=6AB8EYJDbw0)
