@@ -14,14 +14,15 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 :- [http://www.opencompute.org/projects/hardware-management/ Hardware Mgmt Project]: [mailto:hemal.shah@ocproject.net Hemal Shah] (Broadcom), [mailto:jeff.autor@ocproject.net Jeff Autor] (HPE)
 
 ===Sub-Projects and Workstreams===
-::- '''[https://www.opencompute.org/projects/hardware-management-module-incubation Hardware Mgmt Module Subproject]''': [mailto:qian.wang@ocproject.net Qian Wang] (Intel), [mailto:eric.shobe@ocproject.net Eric Schobe] (Dropbox).
-::- '''[https://www.opencompute.org/wiki/Hardware_Management/Open_RMC OpenRMC-DM Subproject]''': [mailto:han.wang@ocproject.net Han Wang] (Meta), [mailto:maciej.mis@intel.com Maciej Mis] (Intel)
+::- '''[https://www.opencompute.org/projects/hardware-management-module-incubation Hardware Mgmt Module Subproject]''': [mailto:kasper.wszolek@intel.com Kasper Wszolek] (Intel), [mailto:eric.shobe@ocproject.net Eric Schobe] (Dropbox).
+::- '''[https://www.opencompute.org/wiki/Hardware_Management/Open_RMC OpenRMC-DM Subproject]''': [mailto:han.wang@ocproject.net Han Wang] (Meta)
 ::- '''[https://www.opencompute.org/projects/hardware-fault-management-incubation Hardware Fault Mgmt Subproject]''':  [mailto:rama.bhimanadhuni@ocproject.net Rama Bhimanadhuni] (Microsoft), & [mailto:yogesh.yarma@ocproject.net Yogesh Varma] (Intel)
 :::- '''[https://www.opencompute.org/wiki/Hardware_Management/FMFM Fleet Memory Fault Mgmt Workstream Wiki]''': [mailto:acwalton@google.com Drew Walton] (Google) & [mailto:yogesh.yarma@ocproject.net Yogesh Varma] (Intel)
-::- '''[https://www.opencompute.org/w/index.php?title=Manageability_Profile_Workstream Profile Workstream Wiki]''': [mailto:john.leung@ocproject.net John Leung] (Intel)
+::- '''[https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/wiki/Manageability-Profile-Workstream Profile Workstream Wiki]''': [mailto:john.leung@ocproject.net John Leung] (Intel)
 ::- '''[https://www.opencompute.org/w/index.php?title=RAS_API_Workstream RAS API Workstream Wiki]''': [mailto:antonio.j.hasbun.marin@intel.com Antonio Hasbun] (Intel) & [mailto:acwalton@google.com Drew Walton] (Google)
 ::- '''[https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/wiki Cloud Service Model (CSM) Workstream Wiki]''': [mailto:xrg@meta.com Panos Christeas] (Meta), [mailto:murugasamy.nachimuthu@intel.com Sammy Nachimuthu] (Intel)
-::- '''[https://www.opencompute.org/w/index.php?title=SMC_Workstream Satellite Management Controller (SMC) Workstream Wiki]''': [mailto:vsahnovich@google.com Vlad Sahnovich] (Google)
+::- '''[https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki Satellite Management Controller Workstream Wiki]''': [mailto:vsahnovich@google.com Vlad Sahnovich] (Google)
+::- '''GPU Management Controller Workstream (no Wiki, CLA workstream)]''': [mailto:jeyork@google.com Justin York] (Google)
 
 ===Steering Committee Representative===
 :- [mailto:john.leung@ocproject.net John Leung] (Intel)
@@ -31,7 +32,6 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 ===Documents and Collateral===
 The documents and collateral associated with this Project
 :- [https://www.opencompute.org/wiki/Hardware_Management/SpecsAndDesigns Specs & Designs]
-:- [https://github.com/opencomputeproject/OCP-Profiles OCP Profiles Github]
 
 ===Processes===
 These processes are used by this Project.  The processes described include specifics that are not covered in the [https://www.opencompute.org/documents/ocp-operating-structure-and-policies-as-of-feb-2024 OCP Operating Structure and Policy] document.  As such, the Structure and Policy document takes precedence if a conflict exists.
@@ -59,6 +59,8 @@ The Hardware Mgmt Project meeting is held on the third Tuesday of every month at
 :- [https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY/edit Meeting Agenda and Minutes]
 
 ==Recordings from Past Calls==
+:- [https://www.youtube.com/watch?v=K1T520gMOOc Sep 17, 2024]
+:- [https://www.youtube.com/watch?v=I7EQduLAjE4 Aug 20, 2024]
 :- [https://www.youtube.com/watch?v=r-X49QdjJws Jul 16, 2024]
 :- [https://www.youtube.com/watch?v=IH_0a1A59Nw Jun 18, 2024]
 :- [https://www.youtube.com/watch?v=0itfEesjL5o May 21, 2024]
