@@ -50,15 +50,17 @@ The Hardware Mgmt Project meeting is held on the third Tuesday of every month at
 :- [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/b581e74d9602c7d4e0f079b4d51630bcdffebd99.pdf Charter]
 :- [https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY/edit Meeting Agenda and Minutes]
 
-==Recordings from Past Calls==
-:- [https://www.youtube.com/watch?v=K1T520gMOOc Sep 17, 2024]
-:- [https://www.youtube.com/watch?v=I7EQduLAjE4 Aug 20, 2024]
-:- [https://www.youtube.com/watch?v=r-X49QdjJws Jul 16, 2024]
-:- [https://www.youtube.com/watch?v=IH_0a1A59Nw Jun 18, 2024]
-:- [https://www.youtube.com/watch?v=0itfEesjL5o May 21, 2024]
-:- [https://www.youtube.com/watch?v=rTv_6z8BYW8 Apr 16, 2024]
-:- [https://www.youtube.com/watch?v=y2Wq1ZVCYBM Mar 19, 2024]
-:- [https://www.youtube.com/watch?v=9fY4NxTRPuo Feb 20, 2024]
+# Recordings from Past Calls
+* [Apr 15, 2025](https://drive.google.com/file/d/1ZTGQkrNzP0tNVvDZcIF1KDlU4rt0aRUq)
+
+* [Sep 17, 2024](https://www.youtube.com/watch?v=K1T520gMOOc)
+* [Aug 20, 2024[(https://www.youtube.com/watch?v=I7EQduLAjE4)
+* [Jul 16, 2024](https://www.youtube.com/watch?v=r-X49QdjJws)
+* [Jun 18, 2024](https://www.youtube.com/watch?v=IH_0a1A59Nw)
+* [May 21, 2024](https://www.youtube.com/watch?v=0itfEesjL5o)
+* [Apr 16, 2024](https://www.youtube.com/watch?v=rTv_6z8BYW8)
+* [Mar 19, 2024](https://www.youtube.com/watch?v=y2Wq1ZVCYBM)
+* [Feb 10, 2024](https://www.youtube.com/watch?v=9fY4NxTRPuo)
 :- [https://www.youtube.com/watch?v=3VoryqOLPEI January 16, 2024]
 :- [https://www.youtube.com/watch?v=fhLwJz-Cz-w November 21, 2023]
 :- [https://www.youtube.com/watch?v=4D86XVyNaEE October 10, 2023]
@@ -132,6 +134,4 @@ The Hardware Mgmt Project meeting is held on the third Tuesday of every month at
 :- [http://files.opencompute.org/oc/public.php?service=files&t=b10b9fe70c9b61a737b5613596874b20 Jan 16th, 2018]
 :- [http://files.opencompute.org/oc/public.php?service=files&t=d9f2d7d4c2efb13cda48e6989aca2619 Nov 28, 2017]
 
-==Specs and Designs==
 
-http://www.opencompute.org/wiki/Hardware_Management/SpecsAndDesigns
