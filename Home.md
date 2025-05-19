@@ -1,6 +1,6 @@
-<img src="https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/552f5f2024f33dac2af9f9088c986baff892bee6.png" width="125" alt="Hardware Management project logo" />
+[Picture](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/552f5f2024f33dac2af9f9088c986baff892bee6.png)
 
-==Welcome==
+# Welcome==
 
 Welcome to the OCP Hardware Management Project.
 
