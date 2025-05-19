@@ -51,39 +51,39 @@ The Hardware Mgmt Project meeting is held on the third Tuesday of every month at
 :- [https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY/edit Meeting Agenda and Minutes]
 
 # Recordings from Past Calls
-* [Apr 15, 2025](https://drive.google.com/file/d/1ZTGQkrNzP0tNVvDZcIF1KDlU4rt0aRUq)
+* Apr 15, 2025 - [Recording](https://drive.google.com/file/d/1ZTGQkrNzP0tNVvDZcIF1KDlU4rt0aRUq)
 
-* [Sep 17, 2024](https://www.youtube.com/watch?v=K1T520gMOOc)
-* [Aug 20, 2024[(https://www.youtube.com/watch?v=I7EQduLAjE4)
-* [Jul 16, 2024](https://www.youtube.com/watch?v=r-X49QdjJws)
-* [Jun 18, 2024](https://www.youtube.com/watch?v=IH_0a1A59Nw)
-* [May 21, 2024](https://www.youtube.com/watch?v=0itfEesjL5o)
-* [Apr 16, 2024](https://www.youtube.com/watch?v=rTv_6z8BYW8)
-* [Mar 19, 2024](https://www.youtube.com/watch?v=y2Wq1ZVCYBM)
-* [Feb 10, 2024](https://www.youtube.com/watch?v=9fY4NxTRPuo)
-:- [https://www.youtube.com/watch?v=3VoryqOLPEI January 16, 2024]
-:- [https://www.youtube.com/watch?v=fhLwJz-Cz-w November 21, 2023]
-:- [https://www.youtube.com/watch?v=4D86XVyNaEE October 10, 2023]
-:- [https://www.youtube.com/watch?v=Jt6k7XqGGOM September 19, 2023]
-:- [https://www.youtube.com/watch?v=hFaAErEsLns August 15, 2023]
-:- [https://www.youtube.com/watch?v=uFavVVW2nEI August 1, 2023] 
-:- [https://www.youtube.com/watch?v=6AB8EYJDbw0 July 18, 2023]
-:- [https://www.youtube.com/watch?v=NCaFW_GRBEE June 20, 2023]
-:- [https://www.youtube.com/watch?v=2jetLB0RzDM June 6, 2023]
-:- [https://www.youtube.com/watch?v=tqeiKz31CEU June 6, 2023]
-:- [https://www.youtube.com/watch?v=lNaeUD4O7a0 May 16, 2023]
-:- [https://www.youtube.com/watch?v=GhFC-jhh040 May 9, 2023]
-:- [https://www.youtube.com/watch?v=-Y5y2H-mkQk May 1, 2023]
-:- [https://www.youtube.com/watch?v=jNDtIMYLvJ4 April 18, 2023]
-:- [https://www.youtube.com/watch?v=eOy8K8jw1NE March 3, 2023]
-:- [https://www.youtube.com/watch?v=KluefmkRQSU Feb 24, 2023]
-:- [https://www.youtube.com/watch?v=49LWPzT3rQg Feb 21, 2023] [https://drive.google.com/file/d/1tKn424U22H9tTeoP_XDFai4-2KeknH-x RAS API Presentation]
-:- [https://www.youtube.com/watch?v=Rq0mLPY_5DM Feb 10th, 2023]
-:- [https://www.youtube.com/watch?v=B8Ai4GxOPBk Feb 3, 2023]
-:- [https://www.youtube.com/watch?v=iEmP2JnP9eI Jan 27, 2023]
-:- [https://www.youtube.com/watch?v=IE4PLrcWq3A Jan 20, 2023]
-:- [https://www.youtube.com/watch?v=gGe_rmgpRYU Jan 17, 2023]
-:- [https://www.youtube.com/watch?v=EqZohdoFaus Jan 13, 2023]
+* Sep 17, 2024 - [Recording](https://www.youtube.com/watch?v=K1T520gMOOc)
+* Aug 20, 2024 - [Recording](https://www.youtube.com/watch?v=I7EQduLAjE4)
+* Jul 16, 2024 - [Recording](https://www.youtube.com/watch?v=r-X49QdjJws)
+* Jun 18, 2024 - [Recording](https://www.youtube.com/watch?v=IH_0a1A59Nw)
+* May 21, 2024 - [Recording](https://www.youtube.com/watch?v=0itfEesjL5o)
+* Apr 16, 2024 - [Recording](https://www.youtube.com/watch?v=rTv_6z8BYW8)
+* Mar 19, 2024 - [Recording](https://www.youtube.com/watch?v=y2Wq1ZVCYBM)
+* Feb 10, 2024 - [Recording](https://www.youtube.com/watch?v=9fY4NxTRPuo)
+* Jan 16, 2024 - [Recording](https://www.youtube.com/watch?v=3VoryqOLPEI)
+* Nov 23, 2023 - [Recording](https://www.youtube.com/watch?v=fhLwJz-Cz-w)
+* Oct 10, 2023 - [Recording](https://www.youtube.com/watch?v=4D86XVyNaEE)
+* Sep 19, 2023 - [Recording](https://www.youtube.com/watch?v=Jt6k7XqGGOM)
+* Aug 15, 2023 - [Recording](https://www.youtube.com/watch?v=hFaAErEsLns)
+* Aug 01, 2023 - [Recording](https://www.youtube.com/watch?v=uFavVVW2nEI) 
+* Jul 18, 2023 - [Recording](https://www.youtube.com/watch?v=6AB8EYJDbw0)
+* Jun 20, 2023 - [Recording](https://www.youtube.com/watch?v=NCaFW_GRBEE)
+* Jun 06, 2023 - [Recording](https://www.youtube.com/watch?v=2jetLB0RzDM)
+* May 23, 2023 - [Recording](https://www.youtube.com/watch?v=tqeiKz31CEU)
+* May 16, 2023 - [Recording](https://www.youtube.com/watch?v=lNaeUD4O7a0)
+* May 09, 2023 - [Recording](https://www.youtube.com/watch?v=GhFC-jhh040)
+* May 01, 2023 - [Recording](https://www.youtube.com/watch?v=-Y5y2H-mkQk)
+* Apr 18, 2023 - [Recording](https://www.youtube.com/watch?v=jNDtIMYLvJ4)
+* Mar 03, 2023 - [Recording](https://www.youtube.com/watch?v=eOy8K8jw1NE)
+* Feb 24, 2023 - [Recording](https://www.youtube.com/watch?v=KluefmkRQSU)
+* Feb 21, 2023 - [Recording](https://www.youtube.com/watch?v=49LWPzT3rQg), [RAS API Presentation](https://drive.google.com/file/d/1tKn424U22H9tTeoP_XDFai4-2KeknH-x)
+* Feb 10, 2023 - [Recording](https://www.youtube.com/watch?v=Rq0mLPY_5DM)
+* Feb 03, 2023 - [Recording](https://www.youtube.com/watch?v=B8Ai4GxOPBk)
+* Jan 27, 2023 - [Recording](https://www.youtube.com/watch?v=iEmP2JnP9eI)
+* Jan 20, 2023 - [Recording](https://www.youtube.com/watch?v=IE4PLrcWq3A)
+* Jan 17, 2023 - [Recording](https://www.youtube.com/watch?v=gGe_rmgpRYU)
+* Jan 13, 2023 - [Recording](https://www.youtube.com/watch?v=EqZohdoFaus)
 :- [https://www.youtube.com/watch?v=zF9ENCRO1g0 Dec 13, 2022]
 :- [https://www.youtube.com/watch?v=V9t4ePZuJj0 June 21st, 2022]
 :- [https://www.youtube.com/watch?v=cr9oe5TJLmA May 17, 2022]
