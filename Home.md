@@ -1,6 +1,6 @@
 Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
 
-[Picture](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/552f5f2024f33dac2af9f9088c986baff892bee6.png)
+![](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/552f5f2024f33dac2af9f9088c986baff892bee6.png)
 
 # Welcome
 
@@ -21,6 +21,8 @@ This Project is open to the public and we welcome all those who would like to be
    * [Profile Workstream Wiki](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/wiki/Manageability-Profile-Workstream) 
    * [Cloud Service Model (CSM) Workstream Wiki (CSM)](https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/wiki)
    * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki)  
+
+![](https://drive.google.com/file/d/1sGfWXsWTaj_x7ff0Ch5GA3zy4N6wQB05)
 
 # Documents and Collateral
 
