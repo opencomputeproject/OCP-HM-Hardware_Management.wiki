@@ -1,55 +1,47 @@
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+
 [Picture](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/552f5f2024f33dac2af9f9088c986baff892bee6.png)
 
-# Welcome==
+# Welcome
 
 Welcome to the OCP Hardware Management Project.
 
 This Project is open to the public and we welcome all those who would like to be involved.
 
-Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+## Project Leadership
+   * [Hardware Mgmt Project](http://www.opencompute.org/projects/hardware-management):  Hemal Shah (Broadcom), Jeff Autor
+   * Steering Committee Representative: John Leung
 
-==Project Leadership==
+## Subprojects and Workstreams
+   * [Hardware Management Module Subproject](https://www.opencompute.org/projects/hardware-management-module-incubation)
+   * [OpenRMC-DM Subproject](https://www.opencompute.org/wiki/Hardware_Management/Open_RMC)
+   * [Hardware Fault Management Subproject](https://www.opencompute.org/projects/hardware-fault-management-incubation)
+       * [Fleet Memory Fault Mgmt Workstream Wiki](https://www.opencompute.org/wiki/Hardware_Management/FMFM) 
+       * [RAS API Workstream](https://www.opencompute.org/w/index.php?title=RAS_API_Workstream)
+   * [Profile Workstream Wiki](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/wiki/Manageability-Profile-Workstream) 
+   * [Cloud Service Model (CSM) Workstream Wiki (CSM)](https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/wiki)
+   * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki)  
 
-===Project===
-:- [http://www.opencompute.org/projects/hardware-management/ Hardware Mgmt Project]: [mailto:hemal.shah@ocproject.net Hemal Shah] (Broadcom), [mailto:jeff.autor@ocproject.net Jeff Autor] (HPE)
+# Documents and Collateral
 
-===Sub-Projects and Workstreams===
-::- '''[https://www.opencompute.org/projects/hardware-management-module-incubation Hardware Mgmt Module Subproject]''': [mailto:kasper.wszolek@intel.com Kasper Wszolek] (Intel), [mailto:eric.shobe@ocproject.net Eric Schobe] (Dropbox).
-::- '''[https://www.opencompute.org/wiki/Hardware_Management/Open_RMC OpenRMC-DM Subproject]''': [mailto:han.wang@ocproject.net Han Wang] (Meta)
-::- '''[https://www.opencompute.org/projects/hardware-fault-management-incubation Hardware Fault Mgmt Subproject]''':  [mailto:rama.bhimanadhuni@ocproject.net Rama Bhimanadhuni] (Microsoft), & [mailto:yogesh.yarma@ocproject.net Yogesh Varma] (Intel)
-:::- '''[https://www.opencompute.org/wiki/Hardware_Management/FMFM Fleet Memory Fault Mgmt Workstream Wiki]''': [mailto:acwalton@google.com Drew Walton] (Google) & [mailto:yogesh.yarma@ocproject.net Yogesh Varma] (Intel)
-::- '''[https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/wiki/Manageability-Profile-Workstream Profile Workstream Wiki]''': [mailto:john.leung@ocproject.net John Leung] (Intel)
-::- '''[https://www.opencompute.org/w/index.php?title=RAS_API_Workstream RAS API Workstream Wiki]''': [mailto:antonio.j.hasbun.marin@intel.com Antonio Hasbun] (Intel) & [mailto:acwalton@google.com Drew Walton] (Google)
-::- '''[https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/wiki Cloud Service Model (CSM) Workstream Wiki]''': [mailto:xrg@meta.com Panos Christeas] (Meta), [mailto:murugasamy.nachimuthu@intel.com Sammy Nachimuthu] (Intel)
-::- '''[https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki Satellite Management Controller Workstream Wiki]''': [mailto:vsahnovich@google.com Vlad Sahnovich] (Google)
-::- '''GPU Management Controller Workstream (no Wiki, CLA workstream)]''': [mailto:jeyork@google.com Justin York] (Google)
+[Archived Specs and Designs](https://www.opencompute.org/wiki/Hardware_Management/SpecsAndDesigns)
 
-===Steering Committee Representative===
-:- [mailto:john.leung@ocproject.net John Leung] (Intel)
+# Processes
+These processes are used by this Project.  The processes described include specifics that are not covered in the [OCP Operating Structure and Policy](https://www.opencompute.org/documents/ocp-operating-structure-and-policies-as-of-feb-2024) document.  As such, the Structure and Policy document takes precedence if a conflict exists.
+   * [Process for starting a workstream](https://docs.google.com/document/d/1NdftNOEF1elFR-Gdjq_iNPhooPMWa59e5YlSdrR0pfw)
+   * [Process for starting a subproject](https://docs.google.com/document/d/1V8WD-tHawqAxV13AFGPoN64TqLGFxYs_CUaq4wXTUMk)
+   * [Process for scheduling and changing meetings](https://docs.google.com/document/d/1CQS5lhctMN8UbyV0lH8wB1LBQ7DfdlOQnP52mA5_7lk)
+   * [Process for making a contribution](https://docs.google.com/document/d/12vMOJ2y8GuSh5YIVe1A7Q_0VtFwEAP-P1VhAAz7re84)
 
-==Documents and Process==
-
-===Documents and Collateral===
-The documents and collateral associated with this Project
-:- [https://www.opencompute.org/wiki/Hardware_Management/SpecsAndDesigns Specs & Designs]
-
-===Processes===
-These processes are used by this Project.  The processes described include specifics that are not covered in the [https://www.opencompute.org/documents/ocp-operating-structure-and-policies-as-of-feb-2024 OCP Operating Structure and Policy] document.  As such, the Structure and Policy document takes precedence if a conflict exists.
-:- [https://docs.google.com/document/d/1NdftNOEF1elFR-Gdjq_iNPhooPMWa59e5YlSdrR0pfw Process for starting a workstream]
-:- [https://docs.google.com/document/d/1V8WD-tHawqAxV13AFGPoN64TqLGFxYs_CUaq4wXTUMk Process for starting a subproject]
-:- [https://docs.google.com/document/d/1CQS5lhctMN8UbyV0lH8wB1LBQ7DfdlOQnP52mA5_7lk Process for scheduling and changing meetings]
-:- [https://docs.google.com/document/d/12vMOJ2y8GuSh5YIVe1A7Q_0VtFwEAP-P1VhAAz7re84 Process for making a contribution]
-:- [https://docs.google.com/document/d/1fCVqsgKruD1hLFQwcqw0Y5vIYL0V3tdzHrgj9hi1n78 Editing Wiki's]
-
-==Get Involved==
+# Get Involved
 The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the links in the Leadership section.)
-:- Attend the project or subprojects meetings. The meetings are shown in the calendar at the bottom of the [https://www.opencompute.org/projects/hardware-management Hardware Mgmt Project webpage].
-:- Participate in the discussion on mailing list.
+   * Attend the project or subprojects meetings. The meetings are shown in the calendar at the bottom of the [Hardware Mgmt Project webpage](https://www.opencompute.org/projects/hardware-management).
+   * Participate in the discussion on mailing list.
 
-==Events: HW Mgmt Tech Talks (outside the Summits)==
-:- 2023 HW Mgmt Tech Talks - [https://www.opencompute.org/events/past-events/2023-ocp-hardware-management-tech-talks Recording and presentations]
-:- 2022 HW Mgmt Tech Talks - [https://www.opencompute.org/events/past-events/ocp-tech-talk-series-hardware-management Recording and presentations]
-:- 2017 HW Mgmt Tech Talks - [https://www.opencompute.org/blog/ocp-engineering-workshops-dcd-colo-and-cloud-videos-are-live Presentations]
+# Events: HW Mgmt Tech Talks (outside the Summits)
+   * 2023 HW Mgmt Tech Talks - [Recordings and presentations](https://www.opencompute.org/events/past-events/2023-ocp-hardware-management-tech-talks)
+   * 2022 HW Mgmt Tech Talks - [Recordings and presentations](https://www.opencompute.org/events/past-events/ocp-tech-talk-series-hardware-management)
+   * 2017 HW Mgmt Tech Talks - [Presentations](https://www.opencompute.org/blog/ocp-engineering-workshops-dcd-colo-and-cloud-videos-are-live)
 
 ==The Hardware Mgmt Meeting==
 The Hardware Mgmt Project meeting is held on the third Tuesday of every month at 8am Pacific Time (11am ET). 
