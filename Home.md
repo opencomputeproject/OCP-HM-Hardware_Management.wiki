@@ -98,6 +98,6 @@ The Hardware Mgmt Project meeting is held on the third Tuesday of every month at
 * Jan 17, 2023 - [Recording](https://www.youtube.com/watch?v=gGe_rmgpRYU)
 * Jan 13, 2023 - [Recording](https://www.youtube.com/watch?v=EqZohdoFaus)
 
-[Archives](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Recording-Archives)
+[Meeting Recording Archives](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Recording-Archives)
 
 
