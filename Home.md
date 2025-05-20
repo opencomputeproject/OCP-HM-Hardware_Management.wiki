@@ -20,12 +20,12 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
    * [OpenRMC-DM Subproject webpage](https://www.opencompute.org/wiki/Hardware_Management/Open_RMC)
    * [Hardware Fault Management Subproject webpage](https://www.opencompute.org/projects/hardware-fault-management-incubation)
        * [Fleet Memory Fault Mgmt Workstream Wiki](https://www.opencompute.org/wiki/Hardware_Management/FMFM) 
-       * [RAS API Workstream webpage](https://www.opencompute.org/w/index.php?title=RAS_API_Workstream)
+       * [RAS API Workstream Wiki](https://www.opencompute.org/w/index.php?title=RAS_API_Workstream)
    * [Profile Workstream Wiki](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/wiki/Manageability-Profile-Workstream) 
    * [Scalable Cloud Infrastructure Management (SCIM) Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SCIM-Scalable_Cloud_Infrastructure_Management/wiki)
    * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki)
    * [Datacenter Diagnostics and Debug Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Datacenter-Diag-and-Debug)
-  * [Open Boot and Management Framework Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Open-Boot-and-Management-Framework) **(closed)**
+  * [Open Boot and Management Framework Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Open-Boot-and-Management-Framework) **(closed workstream)**
 
 # Get Involved
 The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the Subproject and Workstream section.)
