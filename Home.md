@@ -11,7 +11,7 @@ Welcome to the OCP Hardware Management Project.
 
 Below is a diagram of the subprojects and workstreams within the project.  The workstreams can be open or closed.  Open workstreams are chartered by the project and meetings are open for anyone to join.  The open workstreams report out at the project's monthly meeting.
 
-Closed workstreams are chartered by the OCP staff.  The closed workstreams are generally govern by a CLA (contributor license agreement) and their membership is determined by the current members. The closed workstreams may provide updates at the project's monthly meeting.
+Closed workstreams are chartered by the OCP staff.  The closed workstreams are generally governed by a CLA (contributor license agreement) and their membership is determined by the current members. The closed workstreams may provide updates at the project's monthly meeting.
 
 ![](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/blob/fruid/Documents/Wiki_images/Charters.jpg)
 
@@ -24,8 +24,8 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
    * [Profile Workstream Wiki](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/wiki/Manageability-Profile-Workstream) 
    * [Scalable Cloud Infrastructure Management (SCIM) Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SCIM-Scalable_Cloud_Infrastructure_Management/wiki)
    * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki)
-   * [Open Boot and Management Framework Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Open-Boot-and-Management-Framework)
-   * [Datacenter Diagnostics and Debug](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Open-Boot-and-Management-Framework)
+   * [Datacenter Diagnostics and Debug Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Datacenter-Diag-and-Debug)
+  * [Open Boot and Management Framework Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Open-Boot-and-Management-Framework) **(closed)**
 
 # Get Involved
 The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the Subproject and Workstream section.)
