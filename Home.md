@@ -6,8 +6,8 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 Welcome to the OCP Hardware Management Project.
 
 ## Project Leadership
-   * [Hardware Mgmt Project](http://www.opencompute.org/projects/hardware-management):  Hemal Shah (Broadcom), Jeff Autor
-   * Steering Committee Representative: John Leung
+   * [Hardware Mgmt Project](http://www.opencompute.org/projects/hardware-management):  Hemal Shah (Broadcom), Jeff Hilland (HPE)
+   * Steering Committee Representative: John Leung (Intel)
 
 Below is a diagram of the subprojects and workstreams within the project.  The workstreams can be open or closed.  Open workstreams are chartered by the project and meetings are open for anyone to join.  The open workstreams report out at the project's monthly meeting.
 
