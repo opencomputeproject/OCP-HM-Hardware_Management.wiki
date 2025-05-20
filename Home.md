@@ -1,16 +1,20 @@
-Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [http://www.opencompute.org/about/ocp-policies/ OCP Policies] page.  If you have any questions please contact OCP.
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the [OCP Policies](http://www.opencompute.org/about/ocp-policies) page.  If you have any questions please contact OCP.
 
 ![](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/images/552f5f2024f33dac2af9f9088c986baff892bee6.png)
-
 # Welcome
 
 Welcome to the OCP Hardware Management Project.
 
-This Project is open to the public and we welcome all those who would like to be involved.
 
 ## Project Leadership
    * [Hardware Mgmt Project](http://www.opencompute.org/projects/hardware-management):  Hemal Shah (Broadcom), Jeff Autor
    * Steering Committee Representative: John Leung
+
+Below is a diagram of the subprojects and workstreams within the project.  The workstreams can be open or closed.  The open workstreams are chartered by the project and meetings are open for anyone to join.  The open workstreams report out at the project's monthly meeting.
+
+The closed workstreams are chartered by the OCP staff.  The closed workstreams are generally govern by a CLA (contributor license agreement) and their membership is determined by the current members. The closed workstreams may provide updates at the project's monthly meeting.
+
+![](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/blob/fruid/Documents/Wiki_images/Charters.jpg)
 
 ## Subprojects and Workstreams
    * [Hardware Management Module Subproject](https://www.opencompute.org/projects/hardware-management-module-incubation)
@@ -19,10 +23,8 @@ This Project is open to the public and we welcome all those who would like to be
        * [Fleet Memory Fault Mgmt Workstream Wiki](https://www.opencompute.org/wiki/Hardware_Management/FMFM) 
        * [RAS API Workstream](https://www.opencompute.org/w/index.php?title=RAS_API_Workstream)
    * [Profile Workstream Wiki](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/wiki/Manageability-Profile-Workstream) 
-   * [Cloud Service Model (CSM) Workstream Wiki (CSM)](https://github.com/opencomputeproject/OCP-HM-CSM-Cloud_Service_Model/wiki)
+   * [Scalable Cloud Infrastructure Management (SCIM) Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SCIM-Scalable_Cloud_Infrastructure_Management/wiki)
    * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki)  
-
-![](https://drive.google.com/file/d/1sGfWXsWTaj_x7ff0Ch5GA3zy4N6wQB05)
 
 # Documents and Collateral
 
