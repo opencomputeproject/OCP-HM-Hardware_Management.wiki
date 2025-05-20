@@ -28,7 +28,7 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
 # Get Involved
 The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the links in the Leadership section.)
    * Attend the project or subprojects meetings. The meetings are shown in the calendar at the bottom of the [Hardware Mgmt Project webpage](https://www.opencompute.org/projects/hardware-management).
-   * [Agenda & Minutes](https://drive.google.com/file/d/1qipbrn-WYsc2CUoNkPpBWGH0by45jmHw)
+   * [Agenda & Minutes](https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY)
    * Participate in the discussion on the [mailing list](https://ocp-all.groups.io/g/OCP-HWmgt).
 
 # Documents and Collateral
