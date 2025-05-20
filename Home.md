@@ -5,7 +5,6 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 Welcome to the OCP Hardware Management Project.
 
-
 ## Project Leadership
    * [Hardware Mgmt Project](http://www.opencompute.org/projects/hardware-management):  Hemal Shah (Broadcom), Jeff Autor
    * Steering Committee Representative: John Leung
@@ -28,7 +27,15 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
 
 # Documents and Collateral
 
-[Archived Specs and Designs](https://www.opencompute.org/wiki/Hardware_Management/SpecsAndDesigns)
+## FRU Multi-record ID Type
+This project owns the allocation of [Type ID with OCP](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/blob/main/Documents/FRU_MultiRecord_Type_ID/TypeIDs-for-IPMI-FRU-MultiRecord.md) for the IPMI FRU MultiRecord.
+
+To request an allocation:
+* Submit a Github issue to this repository and label the issue as "FRU Type ID"
+* Provide text for the allocation table fields
+
+## Archived Specs Design
+Earlier documents (circa 2019) are kept in the [Archives](https://www.opencompute.org/wiki/Hardware_Management/SpecsAndDesigns)
 
 # Processes
 These processes are used by this Project.  The processes described include specifics that are not covered in the [OCP Operating Structure and Policy](https://www.opencompute.org/documents/ocp-operating-structure-and-policies-as-of-feb-2024) document.  As such, the Structure and Policy document takes precedence if a conflict exists.
@@ -56,6 +63,7 @@ The Hardware Mgmt Project meeting is held on the third Tuesday of every month at
 
 # Recordings from Past Calls
 * Apr 15, 2025 - [Recording](https://drive.google.com/file/d/1ZTGQkrNzP0tNVvDZcIF1KDlU4rt0aRUq)
+* Mar 18, 2025 - [Recording](https://drive.google.com/file/d/1qipbrn-WYsc2CUoNkPpBWGH0by45jmHw)
 
 * Sep 17, 2024 - [Recording](https://www.youtube.com/watch?v=K1T520gMOOc)
 * Aug 20, 2024 - [Recording](https://www.youtube.com/watch?v=I7EQduLAjE4)
