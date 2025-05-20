@@ -25,6 +25,12 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
    * [Scalable Cloud Infrastructure Management (SCIM) Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SCIM-Scalable_Cloud_Infrastructure_Management/wiki)
    * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki)  
 
+# Get Involved
+The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the links in the Leadership section.)
+   * Attend the project or subprojects meetings. The meetings are shown in the calendar at the bottom of the [Hardware Mgmt Project webpage](https://www.opencompute.org/projects/hardware-management).
+   * [Agenda & Minutes](https://drive.google.com/file/d/1qipbrn-WYsc2CUoNkPpBWGH0by45jmHw)
+   * Participate in the discussion on the [mailing list](https://ocp-all.groups.io/g/OCP-HWmgt).
+
 # Documents and Collateral
 
 ## FRU Multi-record ID Type
@@ -43,11 +49,6 @@ These processes are used by this Project.  The processes described include speci
    * [Process for starting a subproject](https://docs.google.com/document/d/1V8WD-tHawqAxV13AFGPoN64TqLGFxYs_CUaq4wXTUMk)
    * [Process for scheduling and changing meetings](https://docs.google.com/document/d/1CQS5lhctMN8UbyV0lH8wB1LBQ7DfdlOQnP52mA5_7lk)
    * [Process for making a contribution](https://docs.google.com/document/d/12vMOJ2y8GuSh5YIVe1A7Q_0VtFwEAP-P1VhAAz7re84)
-
-# Get Involved
-The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the links in the Leadership section.)
-   * Attend the project or subprojects meetings. The meetings are shown in the calendar at the bottom of the [Hardware Mgmt Project webpage](https://www.opencompute.org/projects/hardware-management).
-   * Participate in the discussion on mailing list.
 
 # Events: HW Mgmt Tech Talks (outside the Summits)
    * 2023 HW Mgmt Tech Talks - [Recordings and presentations](https://www.opencompute.org/events/past-events/2023-ocp-hardware-management-tech-talks)
