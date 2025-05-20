@@ -63,6 +63,7 @@ The Hardware Mgmt Project meeting is held on the third Tuesday of every month at
 :- [https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY/edit Meeting Agenda and Minutes]
 
 # Recordings from Past Calls
+* May 20, 2025 - [Recording](https://drive.google.com/file/d/148FlDNNM8Eyk6Zg_B79Mug4rhBT0u9cX)
 * Apr 15, 2025 - [Recording](https://drive.google.com/file/d/1ZTGQkrNzP0tNVvDZcIF1KDlU4rt0aRUq)
 * Mar 18, 2025 - [Recording](https://drive.google.com/file/d/1qipbrn-WYsc2CUoNkPpBWGH0by45jmHw)
 * Feb 18, 2025 - [Recording](https://drive.google.com/file/d/1Rd4Q8pxZRtKxWMO5fzli0_4Mq6Y2jX6n)
