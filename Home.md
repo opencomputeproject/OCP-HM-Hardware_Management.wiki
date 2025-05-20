@@ -28,8 +28,13 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
 # Get Involved
 The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the links in the Leadership section.)
    * Attend the project or subprojects meetings. The meetings are shown in the calendar at the bottom of the [Hardware Mgmt Project webpage](https://www.opencompute.org/projects/hardware-management).
-   * [Agenda & Minutes](https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY)
    * Participate in the discussion on the [mailing list](https://ocp-all.groups.io/g/OCP-HWmgt).
+
+## The Hardware Mgmt Meeting
+The Hardware Mgmt Project meeting is held on the third Tuesday of every month at 8am Pacific Time (11am ET). 
+* The Meeting covers the workstreams and the status update of the subprojects.
+* [Charter](https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/b581e74d9602c7d4e0f079b4d51630bcdffebd99.pdf)
+* [Agenda and Minutes](https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY/edit)
 
 # Documents and Collateral
 
@@ -55,12 +60,7 @@ These processes are used by this Project.  The processes described include speci
    * 2022 HW Mgmt Tech Talks - [Recordings and presentations](https://www.opencompute.org/events/past-events/ocp-tech-talk-series-hardware-management)
    * 2017 HW Mgmt Tech Talks - [Presentations](https://www.opencompute.org/blog/ocp-engineering-workshops-dcd-colo-and-cloud-videos-are-live)
 
-==The Hardware Mgmt Meeting==
-The Hardware Mgmt Project meeting is held on the third Tuesday of every month at 8am Pacific Time (11am ET). 
-:- The Meeting covers the workstreams and the status update of the subprojects.
-:- The mailing list for this meeting is '''OCP-HWmgt@ocp-all.groups.io''' ([https://ocp-all.groups.io/g/OCP-HWmgt Mailing List])
-:- [https://146a55aca6f00848c565-a7635525d40ac1c70300198708936b4e.ssl.cf1.rackcdn.com/files/b581e74d9602c7d4e0f079b4d51630bcdffebd99.pdf Charter]
-:- [https://docs.google.com/document/d/1SmnSsRVo-lBE96lq9Ui8RyMfkUJkFs5hzoV26gaRSjY/edit Meeting Agenda and Minutes]
+
 
 # Recordings from Past Calls
 * May 20, 2025 - [Recording](https://drive.google.com/file/d/148FlDNNM8Eyk6Zg_B79Mug4rhBT0u9cX)
