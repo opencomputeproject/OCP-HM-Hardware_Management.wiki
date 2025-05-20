@@ -26,7 +26,7 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
    * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki)  
 
 # Get Involved
-The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the links in the Leadership section.)
+The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the Subproject and Workstream section.)
    * Attend the project or subprojects meetings. The meetings are shown in the calendar at the bottom of the [Hardware Mgmt Project webpage](https://www.opencompute.org/projects/hardware-management).
    * Participate in the discussion on the [mailing list](https://ocp-all.groups.io/g/OCP-HWmgt).
 
