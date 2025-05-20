@@ -1,1 +1,1 @@
-Chair - Kasper Wszolek
+Co-chairs - Kasper Wszolek and Bharat Pillilli
