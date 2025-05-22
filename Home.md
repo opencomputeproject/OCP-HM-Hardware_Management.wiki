@@ -63,14 +63,14 @@ These processes are used by this Project.  The processes described include speci
    * 2017 HW Mgmt Tech Talks - [Presentations](https://www.opencompute.org/blog/ocp-engineering-workshops-dcd-colo-and-cloud-videos-are-live)
 
 
-
 # Recordings from Past Calls
-* May 20, 2025 - [Recording](https://drive.google.com/file/d/148FlDNNM8Eyk6Zg_B79Mug4rhBT0u9cX)
-* Apr 15, 2025 - [Recording](https://drive.google.com/file/d/1ZTGQkrNzP0tNVvDZcIF1KDlU4rt0aRUq)
-* Mar 18, 2025 - [Recording](https://drive.google.com/file/d/1qipbrn-WYsc2CUoNkPpBWGH0by45jmHw)
-* Feb 18, 2025 - [Recording](https://drive.google.com/file/d/1Rd4Q8pxZRtKxWMO5fzli0_4Mq6Y2jX6n)
-* Jan 21, 2025 - [Recording](https://drive.google.com/file/d/1FZcevM1AM9ql5ewfOuY0XM7-XIs7dLYY)
+* May 20, 2025 - [Recording](https://www.youtube.com/watch?v=ReCiBO8c76o)
+* Apr 15, 2025 - [Recording](https://www.youtube.com/watch?v=vdjDiFJY5pQ)
+* Mar 18, 2025 - [Recording](https://www.youtube.com/watch?v=68kCcCiaR0Q)
+* Feb 18, 2025 - [Recording](https://www.youtube.com/watch?v=cjzs4do_zBI)
+* Jan 21, 2025 - [Recording](https://www.youtube.com/watch?v=PGNrlC2fukk)
 
+* Dec 17, 2024 - [Recording](https://www.youtube.com/watch?v=U-3BPxC3R00)
 * Sep 17, 2024 - [Recording](https://www.youtube.com/watch?v=K1T520gMOOc)
 * Aug 20, 2024 - [Recording](https://www.youtube.com/watch?v=I7EQduLAjE4)
 * Jul 16, 2024 - [Recording](https://www.youtube.com/watch?v=r-X49QdjJws)
