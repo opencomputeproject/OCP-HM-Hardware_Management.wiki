@@ -22,6 +22,7 @@ The workstream will also work with other existing workstreams to enable reuse of
 
 # Sub-Project Leadership
 [Marko Bartscherer](mailto:marko.bartscherer@ocproject.net) (Intel)
+
 To be identified by the community
 
 # Get Involved
@@ -37,12 +38,16 @@ Subscribe to our Calendar https://ocp-all.groups.io/g/ocp-diag-debug/calendar
 Participate in the discussion, mailing list: 
 
 o Post: [ocp-diag-debug@OCP-All.groups.io](mailto:ocp-diag-debug@OCP-All.groups.io)
+
 o Subscribe: [ocp-diag-debug+subscribe@OCP-All.groups.io](mailto:ocp-diag-debug%2Bsubscribe@OCP-All.groups.io)
+
 o Unsubscribe: [ocp-diag-debug+unsubscribe@OCP-All.groups.io](mailto:ocp-diag-debug%2Bunsubscribe@OCP-All.groups.io)
 
 # Review and provide Feedback
 Provide feedback and comments to working documents
+
 Links to OCP DC D&D Shared Drive
+
 [WIP Documents at DC D&D Shared Drive](https://drive.google.com/drive/folders/0AEXqMxFR-3b9Uk9PVA)
 
 # Presentations & Other Documents
