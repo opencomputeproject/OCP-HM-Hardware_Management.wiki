@@ -1,12 +1,15 @@
-# Welcome
-
-Welcome to the OCP Datacenter Diagnostics and Debug Sub-project. 
-
-This is a sub-project of the [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
-
-This Project is open to the public and we welcome all those who would like to be involved.
+# Disclaimer
 
 Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.
+
+# Welcome
+
+Welcome to the OCP Datacenter Diagnostics and Debug Workstream. 
+
+This workstream is part of the [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
+
+This workstream is open to the public and we welcome all those who would like to be involved.
+
 
 # Charter
 
@@ -21,14 +24,14 @@ Scalability across the lifecycle of the datacenter including but not limited to 
 
 The workstream will also work with other existing workstreams to enable reuse of similar constructs.
 
-# Sub-Project Leadership
+# Workstream Leadership
 [Marko Bartscherer](mailto:marko.bartscherer@ocproject.net) (Intel)
 
 To be identified by the community
 
 # Get Involved
 
-Subproject Meets every Thursday (Starting June 12th) from 8-9am PT.
+Workstream meets every Thursday (Starting June 12th) from 8-9am PT.
 
 Please join HWFM meeting from your computer, tablet or smartphone. https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
 
