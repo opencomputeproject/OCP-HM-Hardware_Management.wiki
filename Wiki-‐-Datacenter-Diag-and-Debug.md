@@ -1,1 +1,48 @@
+#Welcome
+
+Welcome to the OCP Datacenter Diagnostics and Debug Sub-project. 
+This is a sub-project of the [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
+
+This Project is open to the public and we welcome all those who would like to be involved.
+
+Disclaimer: Please do not submit any confidential information to the Project Community. All presentation materials, proposals, meeting minutes and/or supporting documents are published by OCP and are open to the public in accordance to OCP's Bylaws and IP Policy. This can be found on the OCP [OCP Policies](https://www.opencompute.org/about/ocp-policies/) page. If you have any questions please contact OCP.
+
 # Charter
+
+Datacenter Diagnostics and Debug
+The Datacenter Diagnostics and Debug workstream will address diagnosing and debugging components and nodes within a datacenter across the lifecycle of the datacenter.  
+The following areas are within the scope of the Workstream:
+
+Create documents that prescribes an architecture including interfaces, protocols, APIs, and data models that communicate diagnostic and debug data across the datacenter.
+
+Analysis existing architectures, interfaces, protocols, APIs, and data models with standards bodies to incorporate and/or improve the effectiveness of these for diagnosing and debugging in the datacenter.
+Scalability across the lifecycle of the datacenter including but not limited to accessible ports, diagnostic and debug capabilities, and security and privacy requirements.
+
+The workstream will also work with other existing workstreams to enable reuse of similar constructs.
+
+# Sub-Project Leadership
+[Marko Bartscherer](mailto:marko.bartscherer@ocproject.net) (Intel)
+To be identified
+
+# Get Involved
+
+Subproject Meets every Thursday (Starting June 12th) from 8-9am PT.
+Please join HWFM meeting from your computer, tablet or smartphone. https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
+Subscribe to our Calendar https://ocp-all.groups.io/g/ocp-diag-debug/calendar
+
+# Mailing List
+Participate in the discussion, mailing list: 
+
+o Post: [ocp-diag-debug@OCP-All.groups.io](mailto:ocp-diag-debug@OCP-All.groups.io)
+o Subscribe: [ocp-diag-debug+subscribe@OCP-All.groups.io](mailto:ocp-diag-debug%2Bsubscribe@OCP-All.groups.io)
+o Unsubscribe: [ocp-diag-debug+unsubscribe@OCP-All.groups.io](mailto:ocp-diag-debug%2Bunsubscribe@OCP-All.groups.io)
+
+# Review and provide Feedback
+Provide feedback and comments to working documents
+Links to OCP DC D&D Shared Drive
+[WIP Documents at DC D&D Shared Drive](https://drive.google.com/drive/folders/0AEXqMxFR-3b9Uk9PVA)
+
+# Presentations & Other Documents
+
+# Past Meeting Recordings
+
