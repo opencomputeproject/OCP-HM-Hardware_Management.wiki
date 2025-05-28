@@ -22,15 +22,18 @@ The workstream will also work with other existing workstreams to enable reuse of
 
 # Sub-Project Leadership
 [Marko Bartscherer](mailto:marko.bartscherer@ocproject.net) (Intel)
-To be identified
+To be identified by the community
 
 # Get Involved
 
 Subproject Meets every Thursday (Starting June 12th) from 8-9am PT.
+
 Please join HWFM meeting from your computer, tablet or smartphone. https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
+
 Subscribe to our Calendar https://ocp-all.groups.io/g/ocp-diag-debug/calendar
 
 # Mailing List
+
 Participate in the discussion, mailing list: 
 
 o Post: [ocp-diag-debug@OCP-All.groups.io](mailto:ocp-diag-debug@OCP-All.groups.io)
