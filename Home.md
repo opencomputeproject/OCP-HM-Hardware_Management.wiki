@@ -17,7 +17,7 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
 
 ## Subprojects and Workstreams
    * [Hardware Management Module Subproject webpage](https://www.opencompute.org/projects/hardware-management-module-incubation)
-   * [OpenRMC-DM Subproject webpage](https://www.opencompute.org/wiki/Hardware_Management/Open_RMC)
+   * [OpenRMC-DM Subproject webpage](https://github.com/opencomputeproject/OCP-HM-OpenRMC-DM/wiki)
    * [Hardware Fault Management Subproject webpage](https://www.opencompute.org/projects/hardware-fault-management-incubation)
        * [Fleet Memory Fault Mgmt Workstream Wiki](https://www.opencompute.org/wiki/Hardware_Management/FMFM) 
        * [RAS API Workstream Wiki](https://www.opencompute.org/w/index.php?title=RAS_API_Workstream)
