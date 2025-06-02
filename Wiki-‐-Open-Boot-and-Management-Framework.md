@@ -1,1 +1,1 @@
-[OCP Open Boot and Management Framework Wiki](https://github.com/opencomputeproject/ocp-obmf-cla/wiki)
+[OCP Open Boot and Management Framework Wiki](https://github.com/opencomputeproject/ocp-obmf/wiki)
