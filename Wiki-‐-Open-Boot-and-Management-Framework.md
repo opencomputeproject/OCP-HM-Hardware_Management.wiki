@@ -1,1 +1,1 @@
-Co-chairs - Kasper Wszolek and Bharat Pillilli
+[OCP Open Boot and Management Framework Wiki](https://github.com/opencomputeproject/ocp-obmf-cla/wiki)
