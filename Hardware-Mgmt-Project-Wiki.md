@@ -65,7 +65,7 @@ These processes are used by this Project.  The processes described include speci
 
 # Recordings from Past Calls
 * May 20, 2025 - [Recording](https://www.youtube.com/watch?v=ReCiBO8c76o)
-* Apr 15, 2025 - [Recording](https://www.youtube.com/watch?v=vdjDiFJY5pQ)
+* Apr 15, 2025 - [Recording](https://www.youtube.com/watch?v=vdjDiFJY5pQ), [DC Diag & Debug WS proposal](https://drive.google.com/file/d/12iGF9ufF3beyjryCTQ0eyLOjlefnd69L)
 * Mar 18, 2025 - [Recording](https://www.youtube.com/watch?v=68kCcCiaR0Q)
 * Feb 18, 2025 - [Recording](https://www.youtube.com/watch?v=cjzs4do_zBI)
 * Jan 21, 2025 - [Recording](https://www.youtube.com/watch?v=PGNrlC2fukk)
