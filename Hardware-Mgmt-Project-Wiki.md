@@ -28,6 +28,8 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
    * [System GPU Management Workstream Wiki](https://github.com/opencomputeproject/ocp-hm-system-gpu-management/wiki)
    * [Open Boot and Management Framework Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Open-Boot-and-Management-Framework) **(closed workstream)**
 
+   * [**Server Project**: DC-SCM Wiki](https://www.opencompute.org/w/index.php?title=Server/MHS/DC-SCM-Specs-and-Designs) **(closed workstream)**
+
 # Get Involved
 The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the Subproject and Workstream section.)
    * Attend the project or subprojects meetings. The meetings are shown in the calendar at the bottom of the [Hardware Mgmt Project webpage](https://www.opencompute.org/projects/hardware-management).
