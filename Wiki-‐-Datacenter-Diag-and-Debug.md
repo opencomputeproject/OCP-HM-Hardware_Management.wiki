@@ -52,20 +52,24 @@ Provide feedback and comments to working documents
 
 Links to OCP DC D&D Shared Drive
 
-[WIP Documents at DC D&D Shared Drive](https://drive.google.com/drive/folders/0AEXqMxFR-3b9Uk9PVA)
+[WIP Documents at DC D&D Shared Drive](https://drive.google.com/drive/folders/17jUQJWY9l2FOI3jzMTvseT5hUTp7Etno?usp=drive_link)
 
 # Presentations & Other Documents
 
-[Presentations](https://drive.google.com/drive/folders/1634EIfODr88i0d55GRHBSlEw3keOgT_1?usp=drive_link)
+[Presentations](https://drive.google.com/drive/folders/1634EIfODr88i0d55GRHBSlEw3keOgT_1?usp=sharing)
 
-[Minutes](https://docs.google.com/document/d/1kLsaYOV4TxfHMXZvDFEty57r6VlzrDgHekPwqTWH_e8/edit?usp=sharing)
+[Minutes](https://drive.google.com/drive/folders/128FseNDsPbAnWcdZnkRFGeFf6Pkz8rBH?usp=sharing)
 
 # Past Meeting Recordings
 
+[Aug 14, 2025](https://drive.google.com/file/d/1fHdWVGryk2OCYvuvCEo6HuXCYO31SWxn/view?usp=sharing)
+
+[Jul 31, 2025](https://drive.google.com/file/d/17-KIHKybFHIeGYsr4fK5-5ph4S6YMcA-/view?usp=sharing)
+
 [Jul 24, 2025](https://drive.google.com/file/d/1i0WU6ErWDLr-S-6MoYa4oajuQx8BgLtA/view?usp=drive_link)
 
-[Jul 17, 2025](https://drive.google.com/file/d/1aNpsLzEXt0OlgXK_vKdW0FnnGyOZDxfD/view?usp=drive_link)
+[Jul 17, 2025](https://drive.google.com/file/d/1aNpsLzEXt0OlgXK_vKdW0FnnGyOZDxfD/view?usp=sharing)
 
-[Jul 10, 2025](https://drive.google.com/file/d/1-nCjAm5pDZXJmAfkAdIPOgcujpw3xw99/view?usp=drive_link)
+[Jul 10, 2025](https://drive.google.com/file/d/1-nCjAm5pDZXJmAfkAdIPOgcujpw3xw99/view?usp=sharing)
 
-[Jun 26, 2025](https://drive.google.com/file/d/1a1kHHeDjJyVQdUGNgfTL_hAYYCqE-vpZ)
+[Jun 26, 2025](https://drive.google.com/file/d/1a1kHHeDjJyVQdUGNgfTL_hAYYCqE-vpZ/view?usp=sharing)
