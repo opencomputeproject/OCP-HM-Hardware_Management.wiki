@@ -26,7 +26,7 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
    * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki)
    * [Datacenter Diagnostics and Debug Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Datacenter-Diag-and-Debug)
    * [System GPU Management Workstream Wiki](https://github.com/opencomputeproject/ocp-hm-system-gpu-management/wiki)
-   * [Open Boot and Management Framework Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Open-Boot-and-Management-Framework) **(closed workstream)**
+   * [Open Boot and Management Framework Workstream Wiki](https://github.com/opencomputeproject/ocp-obmf/wiki) **(closed workstream)**
    * [**Server Project**: DC-SCM Wiki](https://www.opencompute.org/w/index.php?title=Server/MHS/DC-SCM-Specs-and-Designs) **(closed workstream)**
 
 # Get Involved
