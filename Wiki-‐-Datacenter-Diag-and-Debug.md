@@ -62,6 +62,10 @@ Links to OCP DC D&D Shared Drive
 
 # Past Meeting Recordings
 
+[Oct 02, 2025](https://drive.google.com/file/d/14FMg-lVV4IjvcZ62ezLhOzvca6eQJJlf/view?usp=drive_link)
+
+[Sept 25, 2025](https://drive.google.com/file/d/1j59MassnJohWyjCXS_JudCXZyI9P2fUX/view?usp=drive_link)
+
 [Sept 11, 2025](https://drive.google.com/file/d/1F9nTreeoDpiGTKPApPYW7OofcEITM3zm/view?usp=drive_link)
 
 [Sept 4, 2025](https://drive.google.com/file/d/1-GIj8tstL6MjT6k9VLWNpEGSInvplXI5/view?usp=drive_link)
