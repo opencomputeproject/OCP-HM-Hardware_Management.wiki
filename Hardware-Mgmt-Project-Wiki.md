@@ -13,7 +13,7 @@ Below is a diagram of the subprojects and workstreams within the project.  The w
 
 Closed workstreams are chartered by the OCP staff.  The closed workstreams are generally governed by a CLA (contributor license agreement) and their membership is determined by the current members. The closed workstreams may provide updates at the project's monthly meeting.
 
-![](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/blob/fruid/Documents/Wiki_images/Charters.jpg)
+![](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/blob/main/Documents/Wiki_images/Charters.jpg)
 
 ## Subprojects and Workstreams
    * [Hardware Management Module Subproject webpage](https://www.opencompute.org/projects/hardware-management-module-incubation)
