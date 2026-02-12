@@ -16,18 +16,19 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
 ![](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/blob/main/Documents/Wiki_images/Charters.jpg)
 
 ## Subprojects and Workstreams
-   * [Hardware Management Module Subproject webpage](https://www.opencompute.org/projects/hardware-management-module-incubation)
+
    * [OpenRMC-DM Subproject webpage](https://www.opencompute.org/projects/openrmc-dm)
    * [Hardware Fault Management Subproject webpage](https://www.opencompute.org/projects/hardware-fault-management-incubation)
        * [Fleet Memory Fault Mgmt Workstream Wiki](https://www.opencompute.org/wiki/Hardware_Management/FMFM) 
        * [RAS API Workstream Wiki](https://www.opencompute.org/w/index.php?title=RAS_API_Workstream)
-   * [Profile Workstream Wiki](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/wiki/Manageability-Profile-Workstream) 
+       * [Datacenter Diagnostics and Debug Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Datacenter-Diag-and-Debug)
+   * [Hardware Management Module Subproject webpage](https://www.opencompute.org/projects/hardware-management-module-incubation) **(quiesced)**
+   * [Profile Workstream Wiki](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/wiki/Manageability-Profile-Workstream)
    * [Scalable Cloud Infrastructure Management (SCIM) Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SCIM-Scalable_Cloud_Infrastructure_Management/wiki)
-   * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki)
-   * [Datacenter Diagnostics and Debug Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Datacenter-Diag-and-Debug)
+   * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki) **(ad-hoc workstream)**
    * [System GPU Management Workstream Wiki](https://github.com/opencomputeproject/ocp-hm-system-gpu-management/wiki)
-   * [Open Boot and Management Framework Workstream Wiki](https://github.com/opencomputeproject/ocp-obmf/wiki) **(closed workstream)**
-   * [**Server Project**: DC-SCM Wiki](https://www.opencompute.org/w/index.php?title=Server/MHS/DC-SCM-Specs-and-Designs) **(closed workstream)**
+   * [Open Boot and Management Framework Workstream Wiki](https://github.com/opencomputeproject/ocp-obmf/wiki) **(CLA workstream)**
+   * [**Server Project**: DC-SCM Wiki](https://www.opencompute.org/w/index.php?title=Server/MHS/DC-SCM-Specs-and-Designs) **(CLA workstream)**
 
 # Get Involved
 The Hardware Mgmt project and its subprojects have their own webpage, mail-list and wiki.  (See the Subproject and Workstream section.)
