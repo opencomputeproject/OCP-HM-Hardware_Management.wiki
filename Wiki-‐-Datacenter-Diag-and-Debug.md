@@ -65,6 +65,8 @@ Links to OCP DC D&D Shared Drive
 
 [Feb 5, 2026](https://drive.google.com/file/d/1Y_p6PAAnVoXEgjk-uvZVsA7PkS0Ch-c1/view?usp=drive_link)
 
+[Jan 29, 2026](https://drive.google.com/file/d/1QuYImJwmPisujQShspM6YWovZ6ZhiQr2/view?usp=drive_link)
+
 [Jan 22, 2026](https://drive.google.com/file/d/1ANF6UNhwT5zvSssiapSk_EJjPPoVnCL2/view?usp=drive_link)
 
 [Jan 8, 2026](https://drive.google.com/file/d/16EEUM4H9GemruKcBOARyVUlACEekR-JI/view?usp=drive_link)
