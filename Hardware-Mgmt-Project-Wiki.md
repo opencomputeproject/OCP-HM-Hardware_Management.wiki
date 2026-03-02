@@ -21,7 +21,7 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
    * [Hardware Fault Management Subproject webpage](https://www.opencompute.org/projects/hardware-fault-management-incubation)
        * [Fleet Memory Fault Mgmt Workstream Wiki](https://www.opencompute.org/wiki/Hardware_Management/FMFM) 
        * [RAS API Workstream Wiki](https://www.opencompute.org/w/index.php?title=RAS_API_Workstream)
-       * [Datacenter Diagnostics and Debug Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Datacenter-Diag-and-Debug)
+       * [System Debug Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Datacenter-Diag-and-Debug)
    * [Hardware Management Module Subproject webpage](https://www.opencompute.org/projects/hardware-management-module-incubation) **(quiesced)**
    * [Profile Workstream Wiki](https://github.com/opencomputeproject/HWMgmt-OCP-Profiles/wiki/Manageability-Profile-Workstream)
    * [Scalable Cloud Infrastructure Management (SCIM) Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SCIM-Scalable_Cloud_Infrastructure_Management/wiki)
