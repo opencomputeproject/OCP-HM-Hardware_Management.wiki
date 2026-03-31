@@ -4,7 +4,7 @@ Disclaimer: Please do not submit any confidential information to the Project Com
 
 # Welcome
 
-Welcome to the OCP Datacenter Diagnostics and Debug Workstream. 
+Welcome to the OCP System Debug Workstream. 
 
 This workstream is part of the [OCP Hardware Management Project](https://www.opencompute.org/projects/hardware-management)
 
@@ -13,8 +13,8 @@ This workstream is open to the public and we welcome all those who would like to
 
 # Charter
 
-Datacenter Diagnostics and Debug
-The Datacenter Diagnostics and Debug workstream will address diagnosing and debugging components and nodes within a datacenter across the lifecycle of the datacenter.  
+System Debug
+The System Debug workstream will address diagnosing and debugging components and nodes within a datacenter across the lifecycle of the datacenter.  
 The following areas are within the scope of the Workstream:
 
 Create documents that prescribes an architecture including interfaces, protocols, APIs, and data models that communicate diagnostic and debug data across the datacenter.
