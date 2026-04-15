@@ -26,6 +26,7 @@ The workstream will also work with other existing workstreams to enable reuse of
 
 # Workstream Leadership
 [Marko Bartscherer](mailto:marko.bartscherer@ocproject.net) (Intel)
+
 [Enrico Carrieri](mailto:enrico.carrieri@ocproject.net) (Qualcomm)
 
 # Get Involved
