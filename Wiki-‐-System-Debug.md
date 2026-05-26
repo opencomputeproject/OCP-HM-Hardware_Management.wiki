@@ -52,7 +52,7 @@ Participate in the discussion, mailing list:
 
 Provide feedback and comments to working documents.  Links to OCP System Debug Shared Drive (on Google Drive):
 
-[WIP Documents at System Debug Shared Drive](https://drive.google.com/drive/folders/17jUQJWY9l2FOI3jzMTvseT5hUTp7Etno?usp=drive_link)
+* [WIP Documents at System Debug Shared Drive](https://drive.google.com/drive/folders/17jUQJWY9l2FOI3jzMTvseT5hUTp7Etno?usp=drive_link)
 
 # Presentations & Other Documents
 
