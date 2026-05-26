@@ -16,14 +16,16 @@ This workstream is open to the public and we welcome all those who would like to
 The System Debug workstream will address diagnosing and debugging components and nodes within a datacenter across the lifecycle of the datacenter.  
 The following areas are within the scope of the Workstream:
 
-Create documents that prescribes an architecture including interfaces, protocols, APIs, and data models that communicate diagnostic and debug data across the datacenter.
+* Create documents that prescribes an architecture including interfaces, protocols, APIs, and data models that communicate diagnostic and debug data across the datacenter.
 
-Analysis existing architectures, interfaces, protocols, APIs, and data models with standards bodies to incorporate and/or improve the effectiveness of these for diagnosing and debugging in the datacenter.
-Scalability across the lifecycle of the datacenter including but not limited to accessible ports, diagnostic and debug capabilities, and security and privacy requirements.
+* Analysis existing architectures, interfaces, protocols, APIs, and data models with standards bodies to incorporate and/or improve the effectiveness of these for diagnosing and debugging in the datacenter.
+
+* Scalability across the lifecycle of the datacenter including but not limited to accessible ports, diagnostic and debug capabilities, and security and privacy requirements.
 
 The workstream will also work with other existing workstreams to enable reuse of similar constructs.
 
 # Workstream Leadership
+
 [Marko Bartscherer](mailto:marko.bartscherer@ocproject.net) (Intel)
 
 [Enrico Carrieri](mailto:enrico.carrieri@ocproject.net) (Qualcomm Incorporated)
@@ -54,11 +56,11 @@ Provide feedback and comments to working documents.  Links to OCP System Debug S
 
 # Presentations & Other Documents
 
-[Presentations](https://drive.google.com/drive/folders/1634EIfODr88i0d55GRHBSlEw3keOgT_1?usp=sharing)
+[Presentations (Google Drive)](https://drive.google.com/drive/folders/1634EIfODr88i0d55GRHBSlEw3keOgT_1?usp=sharing)
 
-[Minutes](https://drive.google.com/drive/folders/128FseNDsPbAnWcdZnkRFGeFf6Pkz8rBH?usp=sharing)
+[Minutes (Google Drive)](https://drive.google.com/drive/folders/128FseNDsPbAnWcdZnkRFGeFf6Pkz8rBH?usp=sharing)
 
-[WIP Specification](https://github.com/opencomputeproject/OCP-HM-HFM-Hardware_Fault_Management/tree/main/specs/System-Debug/src)
+[WIP Specification (GitHub)](https://github.com/opencomputeproject/OCP-HM-HFM-Hardware_Fault_Management/tree/main/specs/System-Debug/src)
 
 # Past Meeting Recordings
 
