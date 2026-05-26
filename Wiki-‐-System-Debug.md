@@ -13,7 +13,6 @@ This workstream is open to the public and we welcome all those who would like to
 
 # Charter
 
-System Debug
 The System Debug workstream will address diagnosing and debugging components and nodes within a datacenter across the lifecycle of the datacenter.  
 The following areas are within the scope of the Workstream:
 
@@ -27,38 +26,39 @@ The workstream will also work with other existing workstreams to enable reuse of
 # Workstream Leadership
 [Marko Bartscherer](mailto:marko.bartscherer@ocproject.net) (Intel)
 
-[Enrico Carrieri](mailto:enrico.carrieri@ocproject.net) (Qualcomm)
+[Enrico Carrieri](mailto:enrico.carrieri@ocproject.net) (Qualcomm Incorporated)
 
 # Get Involved
 
-Workstream meets every Thursday (Starting June 12th) from 8-9am PT.
+Workstream meets every Thursday at 11 AM Pacific Time.
 
-Please join HWFM meeting from your computer, tablet or smartphone. https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
+Please join the System Debug meeting from your computer, tablet or smartphone. https://opencompute-org.zoom.us/j/88457008756?pwd=B1xywpEYGLhdTFw87tqI7S9NsHCW3b.1
 
-Subscribe to our Calendar https://ocp-all.groups.io/g/ocp-diag-debug/calendar
+Subscribe to our Calendar: https://ocp-all.groups.io/g/ocp-system-debug/calendar
 
 # Mailing List
 
 Participate in the discussion, mailing list: 
 
-o Post: [ocp-diag-debug@OCP-All.groups.io](mailto:ocp-diag-debug@OCP-All.groups.io)
+* Post: [ocp-system-debug@OCP-All.groups.io](mailto:ocp-system-debug@OCP-All.groups.io)
 
-o Subscribe: [ocp-diag-debug+subscribe@OCP-All.groups.io](mailto:ocp-diag-debug%2Bsubscribe@OCP-All.groups.io)
+* Subscribe: [ocp-system-debug+subscribe@OCP-All.groups.io](mailto:ocp-system-debug+subscribe@OCP-All.groups.io)
 
-o Unsubscribe: [ocp-diag-debug+unsubscribe@OCP-All.groups.io](mailto:ocp-diag-debug%2Bunsubscribe@OCP-All.groups.io)
+* Unsubscribe: [ocp-system-debug+unsubscribe@OCP-All.groups.io](mailto:ocp-system-debug+unsubscribe@OCP-All.groups.io)
 
 # Review and provide Feedback
-Provide feedback and comments to working documents
 
-Links to OCP DC D&D Shared Drive
+Provide feedback and comments to working documents.  Links to OCP System Debug Shared Drive (on Google Drive):
 
-[WIP Documents at DC D&D Shared Drive](https://drive.google.com/drive/folders/17jUQJWY9l2FOI3jzMTvseT5hUTp7Etno?usp=drive_link)
+[WIP Documents at System Debug Shared Drive](https://drive.google.com/drive/folders/17jUQJWY9l2FOI3jzMTvseT5hUTp7Etno?usp=drive_link)
 
 # Presentations & Other Documents
 
 [Presentations](https://drive.google.com/drive/folders/1634EIfODr88i0d55GRHBSlEw3keOgT_1?usp=sharing)
 
 [Minutes](https://drive.google.com/drive/folders/128FseNDsPbAnWcdZnkRFGeFf6Pkz8rBH?usp=sharing)
+
+[WIP Specification](https://github.com/opencomputeproject/OCP-HM-HFM-Hardware_Fault_Management/tree/main/specs/System-Debug/src)
 
 # Past Meeting Recordings
 
