@@ -28,6 +28,8 @@ Closed workstreams are chartered by the OCP staff.  The closed workstreams are g
    * [Auxiliary Management Controller Workstream Wiki](https://github.com/opencomputeproject/OCP-HM-SMC-Satellite_Management_Controller/wiki) **(ad-hoc workstream)**
    * [System GPU Management Workstream Wiki](https://github.com/opencomputeproject/ocp-hm-system-gpu-management/wiki)
    * [Open Boot and Management Framework Workstream Wiki](https://github.com/opencomputeproject/ocp-obmf/wiki) **(CLA workstream)**
+   * [Hyperscale GPU Management workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Hyperscale-GPU-Management-Workstream) **(CLA workstream)**
+   * [Hyperscale CPU Management workstream Wiki](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki/Wiki-%E2%80%90-Hyperscale-CPU-Management-Workstream) **(CLA workstream)**
    * [DC-SCM](https://www.opencompute.org/w/index.php?title=Server/MHS/DC-SCM-Specs-and-Designs) (**CLA workstream** in Server Project)
    * [HW Management for Liquid Cooling](https://www.opencompute.org/wiki/Cooling_Environments/Immersion) (workstream in Cooling Environments Project)
 
