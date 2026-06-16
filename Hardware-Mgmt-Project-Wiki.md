@@ -71,6 +71,7 @@ These processes are used by this Project.  The processes described include speci
 
 # Recordings from Past Calls
 
+* Jun 16, 2026 - [Recording](https://drive.google.com/file/d/1blqulE3b5Pz3Sp3v4swRsA14yeMq6pwd)
 * May 19, 2026 - [Recording](https://drive.google.com/file/d/1m8JMpLMjIxjkzXC9p1C9TWsmPis6sjVz)
 * Apr 21, 2026 - [Recording](https://drive.google.com/file/d/1ZbOR-RNz3F4cj4U1lyqevvR6VE7GQ2KX)
 * Mar 17, 2026 - [Recording](https://drive.google.com/file/d/1vGdO58tDXjI2ouLpyqP4CCLlAgv_fm1r)
