@@ -41,10 +41,14 @@ accelerator devices. The primary goals are to (a) ensure that GPU/accelerator de
 |Specification|[OCP GPU FW Update Specification v1.0](https://www.opencompute.org/documents/external-ocp-gpu-fw-update-specification-v1-0-1-pdf)|1.0|October 1, 2024|
 |Specification|[OCP GPU FW Update Specification v0.7](https://www.opencompute.org/documents/ocp-gpu-fw-update-specification-v0-7-pdf)|0.7|June 1, 2023|
 
+| Type | Title | Revision | Date |
+|:-------:|:-------:|:-------:|:-------:|
 |Specification|[OCP GPU & Accelerator Management Interfaces v1.1](https://www.opencompute.org/documents/ocp-gpu-accelerator-management-interfaces-v1-1-pdf)|1.1|November 7, 2025|
 |Specification|[OCP GPU & Accelerator Management Interfaces v1.0](https://www.opencompute.org/documents/ocp-gpu-accelerator-management-interfaces-v1-pdf)|1.0|October 1, 2024|
 |Specification|[OCP GPU & Accelerator Management Interfaces v0.5](https://www.opencompute.org/documents/ocp-gpu-accelerator-management-interfaces-v-5-pdf)|0.5|June 1, 2023|
 
+| Type | Title | Revision | Date |
+|:-------:|:-------:|:-------:|:-------:|
 |Specification|[OCP GPU & Accelerator RAS Requirements v1.7](https://www.opencompute.org/documents/ocp-gpu-and-accelerators-ras-requirements-v1-7-10-23-2025-pdf)|1.7|November 7, 2025|
 |Specification|[OCP GPU & Accelerator RAS Requirements v1.0](https://www.opencompute.org/documents/ocp-gpu-and-accelerators-ras-requirements-1-0-final-pdf)|1.0|October 1, 2024|
 |Specification|[OCP GPU & Accelerator RAS Requirements v0.9](https://www.opencompute.org/documents/ocp-gpu-and-accelerators-ras-requirements-v0-9-pdf)|0.9|August 1, 2024|
