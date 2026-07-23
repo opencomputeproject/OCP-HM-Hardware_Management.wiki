@@ -19,8 +19,11 @@ We encourage active participation from the community and welcome feedback, sugge
 The CLA is comprised of 5 organizations as of today: Microsoft, Meta, Google, NVIDIA, and AMD. The following individuals are the current workstream leads:
 
 GPU FW Update Track Lead: Sujoy Sen - Google
+
 GPU Managebility Interfaces & Telemetry Track Lead: Justin York - Google
+
 GPU RAS Track Lead: Rama Bhimanduni - Microsoft
+
 In addition the GPU compliance tool track, CTAM, is led by: Rajat Madhusudan - Microsoft. 
 
 # Charter
