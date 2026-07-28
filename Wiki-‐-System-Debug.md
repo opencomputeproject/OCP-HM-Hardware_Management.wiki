@@ -64,6 +64,9 @@ Provide feedback and comments to working documents.  Links to OCP System Debug S
 
 # Past Meeting Recordings
 
+Follow the [YouTube Channel](https://www.youtube.com/watch?v=QrlqXzE6QnE&list=PLXLh3_YnLdyQ)
+
+
 [July 9, 2026](https://www.youtube.com/watch?v=ID2ZvBkJm00&t=215s)
 
 [June 18, 2026](https://www.youtube.com/watch?v=Y4R-dapN8uY)
