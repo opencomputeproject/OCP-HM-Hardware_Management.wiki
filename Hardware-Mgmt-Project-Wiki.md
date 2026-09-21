@@ -72,8 +72,9 @@ These processes are used by this Project.  The processes described include speci
 # Recordings from Past Calls
 The meeting recordings (since Jan 2024) are available in a [HW Mgmt Project YouTube Playlist](https://www.youtube.com/watch?v=B7e-JUFchu8&list=PLAG-eekRQBSj2raCCmrbFnFdEX1dRkwoJ&index=27)
 
-* Aug 18, 2026 - [Recording](https://www.youtube.com/watch?v=vHMLnYAqS3w&list=PLAG-eekRQBSj2raCCmrbFnFdEX1dRkwoJ&index=1&pp=iAQB)
-* Jul 17, 2026 - [Recording](https://www.youtube.com/watch?v=B7e-JUFchu8&list=PLAG-eekRQBSj2raCCmrbFnFdEX1dRkwoJ&index=27)
+* Sep 15, 2026 - [Recording](https://youtu.be/aiqiNHkdBFc?si=a9suh4qUzORe719Y)
+* Aug 18, 2026 - [Recording](https://youtu.be/vHMLnYAqS3w?si=RTAo73Yba3UX10Og)
+* Jul 21, 2026 - [Recording](https://youtu.be/B7e-JUFchu8?si=PgsnLYF1Gm5xZ0HV)
 * Jun 16, 2026 - [Recording](https://drive.google.com/file/d/1blqulE3b5Pz3Sp3v4swRsA14yeMq6pwd)
 * May 19, 2026 - [Recording](https://drive.google.com/file/d/1m8JMpLMjIxjkzXC9p1C9TWsmPis6sjVz)
 * Apr 21, 2026 - [Recording](https://drive.google.com/file/d/1ZbOR-RNz3F4cj4U1lyqevvR6VE7GQ2KX)
